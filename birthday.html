@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Bhai</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:radial-gradient(circle,#ff512f,#dd2476);
+font-family:cursive;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+padding:40px;
+border-radius:25px;
+box-shadow:0 0 30px rgba(0,0,0,0.6);
+animation:zoom 2s;
+}
+
+@keyframes zoom{
+from{transform:scale(0)}
+to{transform:scale(1)}
+}
+
+h1{
+font-size:45px;
+}
+
+.message{
+font-size:22px;
+margin-top:20px;
+opacity:0;
+animation:show 3s forwards 2s;
+}
+
+@keyframes show{
+to{opacity:1}
+}
+
+.kohinoor{
+font-size:40px;
+animation:shine 2s infinite alternate;
+}
+
+@keyframes shine{
+from{text-shadow:0 0 10px white;}
+to{text-shadow:0 0 30px cyan;}
+}
+
+.cake{
+font-size:70px;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-15px)}
+}
+
+/* hearts */
+
+.heart{
+position:absolute;
+font-size:24px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh)}
+100%{transform:translateY(-10vh)}
+}
+
+/* confetti */
+
+.confetti{
+position:absolute;
+width:10px;
+height:10px;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh)}
+100%{transform:translateY(110vh)}
+}
+
+/* fireworks */
+
+.firework{
+position:absolute;
+width:6px;
+height:6px;
+border-radius:50%;
+background:white;
+animation:explode 1.5s linear infinite;
+}
+
+@keyframes explode{
+0%{transform:scale(0)}
+100%{transform:scale(6); opacity:0}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="cake">🎂</div>
+
+<h1>🎉 Happy Happy Birthday 🎉</h1>
+
+<div class="kohinoor">💎 Kohinoor Bhai 💎</div>
+
+<p class="message">
+
+May **Mahakal Baba** bless you with happiness, success and good health.  
+You are free to ask **one wish today** 🎁  
+
+</p>
+
+</div>
+
+<script>
+
+/* hearts */
+
+function heart(){
+let h=document.createElement("div")
+h.className="heart"
+h.innerHTML="❤️"
+h.style.left=Math.random()*100+"vw"
+document.body.appendChild(h)
+setTimeout(()=>h.remove(),6000)
+}
+
+setInterval(heart,300)
+
+/* confetti */
+
+function confetti(){
+let c=document.createElement("div")
+c.className="confetti"
+c.style.left=Math.random()*100+"vw"
+c.style.background="hsl("+Math.random()*360+"deg,100%,50%)"
+document.body.appendChild(c)
+setTimeout(()=>c.remove(),5000)
+}
+
+setInterval(confetti,120)
+
+/* fireworks */
+
+function firework(){
+let f=document.createElement("div")
+f.className="firework"
+f.style.left=Math.random()*100+"vw"
+f.style.top=Math.random()*80+"vh"
+document.body.appendChild(f)
+setTimeout(()=>f.remove(),1500)
+}
+
+setInterval(firework,800)
+
+</script>
+
+</body>
+</html>

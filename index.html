@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff416c,#ff4b2b);
+font-family:Arial;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+.box{
+font-size:120px;
+cursor:pointer;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+}
+
+h1{
+font-size:32px;
+margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div>
+
+<h1>🎁 Tap the Gift if I am your Brother</h1>
+
+<div class="box" onclick="openCard()">🎁</div>
+
+</div>
+
+<script>
+
+function openCard(){
+window.location.href="birthday.html";
+}
+
+</script>
+
+</body>
+</html>
